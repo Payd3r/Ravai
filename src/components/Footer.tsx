@@ -31,6 +31,9 @@ const Footer = () => {
   return (
     <footer className="bg-slate-900 text-white py-8">
       <div className="container-custom">
+        <nav aria-label="Pagine principali" className="flex flex-wrap justify-center gap-5 mb-6 text-sm">
+          <Link to="/projects">Portfolio</Link><Link to="/products">Calcola prezzo</Link><Link to="/about">Chi siamo</Link><Link to="/contact">Contatti</Link>
+        </nav>
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-4">
             <p className="text-slate-400 text-sm">

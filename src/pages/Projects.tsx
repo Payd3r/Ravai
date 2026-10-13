@@ -13,7 +13,7 @@ const Projects = () => {
   };
 
   return (
-    <main className="pt-16">
+    <div className="pt-16">
       {/* Hero Section */}
       <section className="gradient-bg pt-20 pb-16">
         <div className="container-custom text-center">
@@ -245,7 +245,7 @@ const Projects = () => {
           </a>
         </div>
       </section>
-    </main>
+    </div>
   );
 };
 

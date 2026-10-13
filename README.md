@@ -131,3 +131,25 @@ docker compose up -d --build
 **Andrea Mauri** (RAVAI Digital Solutions)
 - Website: [ravai.it](https://www.ravai.it/)
 - GitHub: [@Payd3r](https://github.com/Payd3r)
+
+## Immagini responsive e benchmark
+
+`npm run build` e `npm run dev` generano automaticamente le varianti AVIF/WebP
+con Sharp, senza modificare i JPG/PNG originali. `npm run optimize:images` permette
+di rigenerarle separatamente. I file in `public/optimized/` e il manifest in
+`src/data/imageManifest.json` sono generati e ignorati da Git. Le build successive
+riutilizzano le varianti esistenti; i nomi includono un hash per invalidare le cache
+quando cambia un originale o la configurazione dell'encoder.
+
+Per misurare le immagini in Chromium, avviare `npm run preview -- --port 4173`,
+poi usare Playwright CLI (tre campioni simultanei per home/dettaglio, desktop/mobile,
+cache vuota, service worker escluso, download 4 Mbps e latenza 80 ms):
+
+```bash
+playwright-cli -s=imageperf open http://127.0.0.1:4173
+playwright-cli -s=imageperf run-code --filename scripts/benchmark-images.playwright.js
+playwright-cli -s=imageperf run-code --filename scripts/verify-images.playwright.js
+```
+
+La verifica attraversa tutte le card e tutte le slide dei sette progetti,
+su desktop e mobile, e controlla anche il fallback WebP.

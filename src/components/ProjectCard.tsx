@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import type { Project } from '../types/Project';
 import { ExternalLink, Github, Calendar } from 'lucide-react';
 import OptimizedImage from './OptimizedImage';
@@ -35,7 +36,7 @@ const ProjectCard = ({ project, onClick }: ProjectCardProps) => {
             src={cardImage}
             alt={`${project.title} - ${project.subtitle}`}
             className="absolute inset-0 w-full h-full object-cover transition-transform duration-700"
-            priority={false} // Lazy load
+            sizes="(min-width: 1280px) 384px, (min-width: 1024px) calc((100vw - 128px) / 3), (min-width: 768px) calc((100vw - 80px) / 2), (min-width: 640px) calc(100vw - 48px), calc(100vw - 32px)"
           />
         ) : (
           <div className="absolute inset-0 bg-gradient-to-br from-slate-100 via-blue-50 to-indigo-50 flex items-center justify-center transition-transform duration-700">
@@ -96,7 +97,7 @@ const ProjectCard = ({ project, onClick }: ProjectCardProps) => {
 
         {/* Titolo e Descrizione */}
         <h3 className="text-2xl font-extrabold text-slate-900 mb-3 group-hover:text-[rgb(15,23,42)] transition-colors duration-300 line-clamp-1">
-          {project.title}
+          <Link to={`/projects/${project.id}`} onClick={(event) => event.stopPropagation()}>{project.title}</Link>
         </h3>
 
         <p className="text-slate-600 text-base leading-relaxed line-clamp-3 mb-4 flex-1">

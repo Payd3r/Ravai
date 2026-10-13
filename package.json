@@ -9,13 +9,14 @@
   "scripts": {
     "dev": "vite",
     "docker:dev": "docker compose -f docker-compose.dev.yml up --build",
-    "build": "tsc -b && vite build && node scripts/generate-route-html.js",
-    "build:optimized": "npm run optimize:images && npm run build",
+    "build": "npm run optimize:images && tsc -b && vite build && vite build --config vite.seo.config.ts && node scripts/generate-route-html.js",
+    "build:optimized": "npm run build",
     "build:analyze": "npm run build && npm run analyze:performance",
     "lint": "eslint .",
     "preview": "vite preview",
     "optimize:images": "node scripts/optimize-images.js",
-    "analyze:performance": "node scripts/performance-analysis.js"
+    "analyze:performance": "node scripts/performance-analysis.js",
+    "predev": "npm run optimize:images"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
@@ -38,6 +39,7 @@
     "eslint-plugin-react-refresh": "^0.4.20",
     "globals": "^16.3.0",
     "postcss": "^8.5.6",
+    "sharp": "^0.35.5",
     "tailwindcss": "^3.4.17",
     "typescript": "~5.8.3",
     "typescript-eslint": "^8.35.1",

@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+.seo-build/
+
+.playwright-cli/
+
+# Generated responsive images (npm run optimize:images / build / dev)
+public/optimized/
+src/data/imageManifest.json

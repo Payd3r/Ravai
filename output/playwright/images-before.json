@@ -1,0 +1,821 @@
+{
+  "baseURL": "http://127.0.0.1:4184",
+  "network": "4 Mbps download, 80 ms latency; cold cache; 3 concurrent samples per condition",
+  "results": [
+    {
+      "profile": "desktop",
+      "path": "/",
+      "run": 1,
+      "readyMs": 34368.90000009537,
+      "lcp": 24720,
+      "cls": 0.024262994409882974,
+      "images": [
+        {
+          "url": "/cardCover/i_gladiatori.jpg",
+          "bytes": 2433831,
+          "durationMs": 29141.299999952316
+        },
+        {
+          "url": "/cardCover/le_chic.jpg",
+          "bytes": 1941307,
+          "durationMs": 23435.5
+        },
+        {
+          "url": "/cardCover/betta47.jpg",
+          "bytes": 2811730,
+          "durationMs": 33491.799999952316
+        },
+        {
+          "url": "/cardCover/nicola.jpg",
+          "bytes": 1355773,
+          "durationMs": 16934.5
+        },
+        {
+          "url": "/cardCover/le_chic.jpg",
+          "bytes": 1941307,
+          "durationMs": 24320.599999904633
+        },
+        {
+          "url": "/cardCover/betta47.jpg",
+          "bytes": 2811730,
+          "durationMs": 34013.799999952316
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/cardCover/nicola.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": true
+        },
+        {
+          "src": "/cardCover/betta47.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": true
+        },
+        {
+          "src": "/cardCover/le_chic.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": true
+        },
+        {
+          "src": "/cardCover/la_lariana.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": false
+        },
+        {
+          "src": "/cardCover/faraostudio.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": false
+        },
+        {
+          "src": "/cardCover/ilariaugc.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": false
+        },
+        {
+          "src": "/cardCover/i_gladiatori.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": false
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "path": "/",
+      "run": 2,
+      "readyMs": 37733.5,
+      "lcp": 24464,
+      "cls": 0.024262994409882974,
+      "images": [
+        {
+          "url": "/cardCover/betta47.jpg",
+          "bytes": 2811730,
+          "durationMs": 33822.5
+        },
+        {
+          "url": "/cardCover/i_gladiatori.jpg",
+          "bytes": 2433831,
+          "durationMs": 29076.5
+        },
+        {
+          "url": "/cardCover/le_chic.jpg",
+          "bytes": 1941307,
+          "durationMs": 23420.60000014305
+        },
+        {
+          "url": "/cardCover/betta47.jpg",
+          "bytes": 2811730,
+          "durationMs": 34379
+        },
+        {
+          "url": "/cardCover/le_chic.jpg",
+          "bytes": 1941307,
+          "durationMs": 24000.200000047684
+        },
+        {
+          "url": "/cardCover/nicola.jpg",
+          "bytes": 1355773,
+          "durationMs": 16925
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/cardCover/nicola.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": true
+        },
+        {
+          "src": "/cardCover/betta47.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": true
+        },
+        {
+          "src": "/cardCover/le_chic.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": true
+        },
+        {
+          "src": "/cardCover/la_lariana.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": false
+        },
+        {
+          "src": "/cardCover/faraostudio.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": false
+        },
+        {
+          "src": "/cardCover/ilariaugc.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": false
+        },
+        {
+          "src": "/cardCover/i_gladiatori.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": false
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "path": "/",
+      "run": 3,
+      "readyMs": 38504.200000047684,
+      "lcp": 17872,
+      "cls": 0.028151883298771864,
+      "images": [
+        {
+          "url": "/cardCover/i_gladiatori.jpg",
+          "bytes": 2433831,
+          "durationMs": 28821.099999904633
+        },
+        {
+          "url": "/cardCover/betta47.jpg",
+          "bytes": 2811730,
+          "durationMs": 34736.90000009537
+        },
+        {
+          "url": "/cardCover/le_chic.jpg",
+          "bytes": 1941307,
+          "durationMs": 23618.800000190735
+        },
+        {
+          "url": "/cardCover/betta47.jpg",
+          "bytes": 2811730,
+          "durationMs": 34224.799999952316
+        },
+        {
+          "url": "/cardCover/le_chic.jpg",
+          "bytes": 1941307,
+          "durationMs": 23771.200000047684
+        },
+        {
+          "url": "/cardCover/nicola.jpg",
+          "bytes": 1355773,
+          "durationMs": 17272.799999952316
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/cardCover/nicola.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": true
+        },
+        {
+          "src": "/cardCover/betta47.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": true
+        },
+        {
+          "src": "/cardCover/le_chic.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": true
+        },
+        {
+          "src": "/cardCover/la_lariana.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": false
+        },
+        {
+          "src": "/cardCover/faraostudio.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": false
+        },
+        {
+          "src": "/cardCover/ilariaugc.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": false
+        },
+        {
+          "src": "/cardCover/i_gladiatori.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 382,
+          "complete": false
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "path": "/",
+      "run": 1,
+      "readyMs": 29989.299999952316,
+      "lcp": 20424,
+      "cls": 0.1020041799364777,
+      "images": [
+        {
+          "url": "/cardCover/i_gladiatori.jpg",
+          "bytes": 2433831,
+          "durationMs": 27266.799999952316
+        },
+        {
+          "url": "/cardCover/betta47.jpg",
+          "bytes": 2811730,
+          "durationMs": 29609.700000047684
+        },
+        {
+          "url": "/cardCover/le_chic.jpg",
+          "bytes": 1941307,
+          "durationMs": 25097.5
+        },
+        {
+          "url": "/cardCover/betta47.jpg",
+          "bytes": 2811730,
+          "durationMs": 29627.599999904633
+        },
+        {
+          "url": "/cardCover/le_chic.jpg",
+          "bytes": 1941307,
+          "durationMs": 24291.900000095367
+        },
+        {
+          "url": "/cardCover/nicola.jpg",
+          "bytes": 1355773,
+          "durationMs": 17174.099999904633
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/cardCover/nicola.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 356,
+          "complete": true
+        },
+        {
+          "src": "/cardCover/betta47.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 356,
+          "complete": true
+        },
+        {
+          "src": "/cardCover/le_chic.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 356,
+          "complete": true
+        },
+        {
+          "src": "/cardCover/la_lariana.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 356,
+          "complete": false
+        },
+        {
+          "src": "/cardCover/faraostudio.jpg",
+          "naturalWidth": 0,
+          "renderedWidth": 356,
+          "complete": false
+        },
+        {
+          "src": "/cardCover/ilariaugc.jpg",
+          "naturalWidth": 0,
+          "renderedWidth": 356,
+          "complete": false
+        },
+        {
+          "src": "/cardCover/i_gladiatori.jpg",
+          "naturalWidth": 0,
+          "renderedWidth": 356,
+          "complete": false
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "path": "/",
+      "run": 2,
+      "readyMs": 32028.900000095367,
+      "lcp": 20592,
+      "cls": 0.09017189098208625,
+      "images": [
+        {
+          "url": "/cardCover/i_gladiatori.jpg",
+          "bytes": 2433831,
+          "durationMs": 27299.400000095367
+        },
+        {
+          "url": "/cardCover/le_chic.jpg",
+          "bytes": 1941307,
+          "durationMs": 25304.699999809265
+        },
+        {
+          "url": "/cardCover/betta47.jpg",
+          "bytes": 2811730,
+          "durationMs": 29597.89999985695
+        },
+        {
+          "url": "/cardCover/le_chic.jpg",
+          "bytes": 1941307,
+          "durationMs": 24317.799999952316
+        },
+        {
+          "url": "/cardCover/betta47.jpg",
+          "bytes": 2811730,
+          "durationMs": 29615.39999985695
+        },
+        {
+          "url": "/cardCover/nicola.jpg",
+          "bytes": 1355773,
+          "durationMs": 16759.200000047684
+        },
+        {
+          "url": "/cardCover/la_lariana.jpg",
+          "bytes": 2207572,
+          "durationMs": 30634.299999952316
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/cardCover/nicola.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 356,
+          "complete": true
+        },
+        {
+          "src": "/cardCover/betta47.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 356,
+          "complete": true
+        },
+        {
+          "src": "/cardCover/le_chic.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 356,
+          "complete": true
+        },
+        {
+          "src": "/cardCover/la_lariana.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 356,
+          "complete": true
+        },
+        {
+          "src": "/cardCover/faraostudio.jpg",
+          "naturalWidth": 0,
+          "renderedWidth": 356,
+          "complete": false
+        },
+        {
+          "src": "/cardCover/ilariaugc.jpg",
+          "naturalWidth": 0,
+          "renderedWidth": 356,
+          "complete": false
+        },
+        {
+          "src": "/cardCover/i_gladiatori.jpg",
+          "naturalWidth": 0,
+          "renderedWidth": 356,
+          "complete": false
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "path": "/",
+      "run": 3,
+      "readyMs": 32319,
+      "lcp": 20428,
+      "cls": 0.09017189098208625,
+      "images": [
+        {
+          "url": "/cardCover/i_gladiatori.jpg",
+          "bytes": 2433831,
+          "durationMs": 27401.599999904633
+        },
+        {
+          "url": "/cardCover/betta47.jpg",
+          "bytes": 2811730,
+          "durationMs": 29777.39999985695
+        },
+        {
+          "url": "/cardCover/le_chic.jpg",
+          "bytes": 1941307,
+          "durationMs": 23378.099999904633
+        },
+        {
+          "url": "/cardCover/le_chic.jpg",
+          "bytes": 1941307,
+          "durationMs": 24297
+        },
+        {
+          "url": "/cardCover/betta47.jpg",
+          "bytes": 2811730,
+          "durationMs": 30075
+        },
+        {
+          "url": "/cardCover/nicola.jpg",
+          "bytes": 1355773,
+          "durationMs": 18438
+        },
+        {
+          "url": "/cardCover/la_lariana.jpg",
+          "bytes": 2207572,
+          "durationMs": 30965.099999904633
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/cardCover/nicola.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 356,
+          "complete": true
+        },
+        {
+          "src": "/cardCover/betta47.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 356,
+          "complete": true
+        },
+        {
+          "src": "/cardCover/le_chic.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 356,
+          "complete": true
+        },
+        {
+          "src": "/cardCover/la_lariana.jpg",
+          "naturalWidth": 2662,
+          "renderedWidth": 356,
+          "complete": true
+        },
+        {
+          "src": "/cardCover/faraostudio.jpg",
+          "naturalWidth": 0,
+          "renderedWidth": 356,
+          "complete": false
+        },
+        {
+          "src": "/cardCover/ilariaugc.jpg",
+          "naturalWidth": 0,
+          "renderedWidth": 356,
+          "complete": false
+        },
+        {
+          "src": "/cardCover/i_gladiatori.jpg",
+          "naturalWidth": 0,
+          "renderedWidth": 356,
+          "complete": false
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "path": "/projects/project-2",
+      "run": 2,
+      "readyMs": 16951.099999904633,
+      "lcp": 728,
+      "cls": 0.0015747191880465534,
+      "images": [
+        {
+          "url": "/carouselMockup/Betta47/0.png",
+          "bytes": 24447,
+          "durationMs": 484.2999999523163
+        },
+        {
+          "url": "/carouselMockup/Betta47/1.png",
+          "bytes": 1508076,
+          "durationMs": 16801
+        },
+        {
+          "url": "/carouselMockup/Betta47/3.png",
+          "bytes": 915956,
+          "durationMs": 11766.5
+        },
+        {
+          "url": "/carouselMockup/Betta47/2.png",
+          "bytes": 1369797,
+          "durationMs": 15730.799999952316
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/carouselMockup/Betta47/1.png",
+          "naturalWidth": 1288,
+          "renderedWidth": 795,
+          "complete": true
+        },
+        {
+          "src": "/carouselMockup/Betta47/2.png",
+          "naturalWidth": 1288,
+          "renderedWidth": 795,
+          "complete": true
+        },
+        {
+          "src": "/carouselMockup/Betta47/3.png",
+          "naturalWidth": 1288,
+          "renderedWidth": 795,
+          "complete": true
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "path": "/projects/project-2",
+      "run": 1,
+      "readyMs": 16965,
+      "lcp": 692,
+      "cls": 0.0015747191880465534,
+      "images": [
+        {
+          "url": "/carouselMockup/Betta47/0.png",
+          "bytes": 24447,
+          "durationMs": 467.89999985694885
+        },
+        {
+          "url": "/carouselMockup/Betta47/1.png",
+          "bytes": 1508076,
+          "durationMs": 16825.599999904633
+        },
+        {
+          "url": "/carouselMockup/Betta47/3.png",
+          "bytes": 915956,
+          "durationMs": 11798.599999904633
+        },
+        {
+          "url": "/carouselMockup/Betta47/2.png",
+          "bytes": 1369797,
+          "durationMs": 15750.200000047684
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/carouselMockup/Betta47/1.png",
+          "naturalWidth": 1288,
+          "renderedWidth": 795,
+          "complete": true
+        },
+        {
+          "src": "/carouselMockup/Betta47/2.png",
+          "naturalWidth": 1288,
+          "renderedWidth": 795,
+          "complete": true
+        },
+        {
+          "src": "/carouselMockup/Betta47/3.png",
+          "naturalWidth": 1288,
+          "renderedWidth": 795,
+          "complete": true
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "path": "/projects/project-2",
+      "run": 3,
+      "readyMs": 16946.10000014305,
+      "lcp": 688,
+      "cls": 0.0015747191880465534,
+      "images": [
+        {
+          "url": "/carouselMockup/Betta47/0.png",
+          "bytes": 24447,
+          "durationMs": 469.90000009536743
+        },
+        {
+          "url": "/carouselMockup/Betta47/1.png",
+          "bytes": 1508076,
+          "durationMs": 16803.800000190735
+        },
+        {
+          "url": "/carouselMockup/Betta47/2.png",
+          "bytes": 1369797,
+          "durationMs": 15744.599999904633
+        },
+        {
+          "url": "/carouselMockup/Betta47/3.png",
+          "bytes": 915956,
+          "durationMs": 11797.100000143051
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/carouselMockup/Betta47/1.png",
+          "naturalWidth": 1288,
+          "renderedWidth": 795,
+          "complete": true
+        },
+        {
+          "src": "/carouselMockup/Betta47/2.png",
+          "naturalWidth": 1288,
+          "renderedWidth": 795,
+          "complete": true
+        },
+        {
+          "src": "/carouselMockup/Betta47/3.png",
+          "naturalWidth": 1288,
+          "renderedWidth": 795,
+          "complete": true
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "path": "/projects/project-2",
+      "run": 2,
+      "readyMs": 16832.299999952316,
+      "lcp": 1472,
+      "cls": 6.063811394968322e-05,
+      "images": [
+        {
+          "url": "/carouselMockup/Betta47/0.png",
+          "bytes": 24447,
+          "durationMs": 1307.2999999523163
+        },
+        {
+          "url": "/carouselMockup/Betta47/1.png",
+          "bytes": 1508076,
+          "durationMs": 16718.700000047684
+        },
+        {
+          "url": "/carouselMockup/Betta47/3.png",
+          "bytes": 915956,
+          "durationMs": 11051.100000143051
+        },
+        {
+          "url": "/carouselMockup/Betta47/2.png",
+          "bytes": 1369797,
+          "durationMs": 15653.600000143051
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/carouselMockup/Betta47/1.png",
+          "naturalWidth": 1288,
+          "renderedWidth": 358,
+          "complete": true
+        },
+        {
+          "src": "/carouselMockup/Betta47/2.png",
+          "naturalWidth": 1288,
+          "renderedWidth": 358,
+          "complete": true
+        },
+        {
+          "src": "/carouselMockup/Betta47/3.png",
+          "naturalWidth": 1288,
+          "renderedWidth": 358,
+          "complete": true
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "path": "/projects/project-2",
+      "run": 1,
+      "readyMs": 16936,
+      "lcp": 660,
+      "cls": 6.063811394968322e-05,
+      "images": [
+        {
+          "url": "/carouselMockup/Betta47/0.png",
+          "bytes": 24447,
+          "durationMs": 481.09999990463257
+        },
+        {
+          "url": "/carouselMockup/Betta47/1.png",
+          "bytes": 1508076,
+          "durationMs": 16828.099999904633
+        },
+        {
+          "url": "/carouselMockup/Betta47/2.png",
+          "bytes": 1369797,
+          "durationMs": 15774.900000095367
+        },
+        {
+          "url": "/carouselMockup/Betta47/3.png",
+          "bytes": 915956,
+          "durationMs": 11791.099999904633
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/carouselMockup/Betta47/1.png",
+          "naturalWidth": 1288,
+          "renderedWidth": 358,
+          "complete": true
+        },
+        {
+          "src": "/carouselMockup/Betta47/2.png",
+          "naturalWidth": 1288,
+          "renderedWidth": 358,
+          "complete": true
+        },
+        {
+          "src": "/carouselMockup/Betta47/3.png",
+          "naturalWidth": 1288,
+          "renderedWidth": 358,
+          "complete": true
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "path": "/projects/project-2",
+      "run": 3,
+      "readyMs": 17009.200000047684,
+      "lcp": 672,
+      "cls": 6.063811394968322e-05,
+      "images": [
+        {
+          "url": "/carouselMockup/Betta47/0.png",
+          "bytes": 24447,
+          "durationMs": 488.19999980926514
+        },
+        {
+          "url": "/carouselMockup/Betta47/1.png",
+          "bytes": 1508076,
+          "durationMs": 16886.5
+        },
+        {
+          "url": "/carouselMockup/Betta47/2.png",
+          "bytes": 1369797,
+          "durationMs": 15746
+        },
+        {
+          "url": "/carouselMockup/Betta47/3.png",
+          "bytes": 915956,
+          "durationMs": 11813.299999952316
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/carouselMockup/Betta47/1.png",
+          "naturalWidth": 1288,
+          "renderedWidth": 358,
+          "complete": true
+        },
+        {
+          "src": "/carouselMockup/Betta47/2.png",
+          "naturalWidth": 1288,
+          "renderedWidth": 358,
+          "complete": true
+        },
+        {
+          "src": "/carouselMockup/Betta47/3.png",
+          "naturalWidth": 1288,
+          "renderedWidth": 358,
+          "complete": true
+        }
+      ]
+    }
+  ],
+  "carouselAutoplay": "stopped before measurement"
+}

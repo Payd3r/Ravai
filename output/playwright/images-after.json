@@ -1,0 +1,654 @@
+{
+  "baseURL": "http://127.0.0.1:4183",
+  "network": "4 Mbps download, 80 ms latency; cold cache; 3 concurrent samples per condition",
+  "results": [
+    {
+      "profile": "desktop",
+      "path": "/",
+      "run": 3,
+      "readyMs": 1345,
+      "lcp": 1292,
+      "cls": 0.024262994409882974,
+      "images": [
+        {
+          "url": "/optimized/5f453ff28a9b7867-400.avif",
+          "bytes": 7931,
+          "durationMs": 928.5
+        },
+        {
+          "url": "/optimized/0000d3fea46563ff-400.avif",
+          "bytes": 12718,
+          "durationMs": 835
+        },
+        {
+          "url": "/optimized/5615ed14eaf4d1d5-400.avif",
+          "bytes": 9347,
+          "durationMs": 1009.1000001430511
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/optimized/5f453ff28a9b7867-400.avif",
+          "naturalWidth": 384,
+          "renderedWidth": 382,
+          "complete": true
+        },
+        {
+          "src": "/optimized/0000d3fea46563ff-400.avif",
+          "naturalWidth": 384,
+          "renderedWidth": 382,
+          "complete": true
+        },
+        {
+          "src": "/optimized/5615ed14eaf4d1d5-400.avif",
+          "naturalWidth": 384,
+          "renderedWidth": 382,
+          "complete": true
+        },
+        {
+          "src": "/optimized/0d0299314b14063d-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 382,
+          "complete": false
+        },
+        {
+          "src": "/optimized/353a1132a0066e5a-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 382,
+          "complete": false
+        },
+        {
+          "src": "/optimized/5297e01fed45716e-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 382,
+          "complete": false
+        },
+        {
+          "src": "/optimized/3acb72f132090adf-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 382,
+          "complete": false
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "path": "/",
+      "run": 2,
+      "readyMs": 1355.7999999523163,
+      "lcp": 392,
+      "cls": 0.024262994409882974,
+      "images": [
+        {
+          "url": "/optimized/5f453ff28a9b7867-400.avif",
+          "bytes": 7931,
+          "durationMs": 791.2999999523163
+        },
+        {
+          "url": "/optimized/0000d3fea46563ff-400.avif",
+          "bytes": 12718,
+          "durationMs": 1004.6000001430511
+        },
+        {
+          "url": "/optimized/5615ed14eaf4d1d5-400.avif",
+          "bytes": 9347,
+          "durationMs": 947.2000000476837
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/optimized/5f453ff28a9b7867-400.avif",
+          "naturalWidth": 384,
+          "renderedWidth": 382,
+          "complete": true
+        },
+        {
+          "src": "/optimized/0000d3fea46563ff-400.avif",
+          "naturalWidth": 384,
+          "renderedWidth": 382,
+          "complete": true
+        },
+        {
+          "src": "/optimized/5615ed14eaf4d1d5-400.avif",
+          "naturalWidth": 384,
+          "renderedWidth": 382,
+          "complete": true
+        },
+        {
+          "src": "/optimized/0d0299314b14063d-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 382,
+          "complete": false
+        },
+        {
+          "src": "/optimized/353a1132a0066e5a-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 382,
+          "complete": false
+        },
+        {
+          "src": "/optimized/5297e01fed45716e-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 382,
+          "complete": false
+        },
+        {
+          "src": "/optimized/3acb72f132090adf-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 382,
+          "complete": false
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "path": "/",
+      "run": 1,
+      "readyMs": 1383,
+      "lcp": 1344,
+      "cls": 0.024262994409882974,
+      "images": [
+        {
+          "url": "/optimized/5f453ff28a9b7867-400.avif",
+          "bytes": 7931,
+          "durationMs": 981.2000000476837
+        },
+        {
+          "url": "/optimized/0000d3fea46563ff-400.avif",
+          "bytes": 12718,
+          "durationMs": 825.2999999523163
+        },
+        {
+          "url": "/optimized/5615ed14eaf4d1d5-400.avif",
+          "bytes": 9347,
+          "durationMs": 926.7999999523163
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/optimized/5f453ff28a9b7867-400.avif",
+          "naturalWidth": 384,
+          "renderedWidth": 382,
+          "complete": true
+        },
+        {
+          "src": "/optimized/0000d3fea46563ff-400.avif",
+          "naturalWidth": 384,
+          "renderedWidth": 382,
+          "complete": true
+        },
+        {
+          "src": "/optimized/5615ed14eaf4d1d5-400.avif",
+          "naturalWidth": 384,
+          "renderedWidth": 382,
+          "complete": true
+        },
+        {
+          "src": "/optimized/0d0299314b14063d-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 382,
+          "complete": false
+        },
+        {
+          "src": "/optimized/353a1132a0066e5a-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 382,
+          "complete": false
+        },
+        {
+          "src": "/optimized/5297e01fed45716e-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 382,
+          "complete": false
+        },
+        {
+          "src": "/optimized/3acb72f132090adf-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 382,
+          "complete": false
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "path": "/projects/project-2",
+      "run": 1,
+      "readyMs": 2181.5,
+      "lcp": 1780,
+      "cls": 0.0015747191880465534,
+      "images": [
+        {
+          "url": "/optimized/753ce23140563870-1600.avif",
+          "bytes": 657,
+          "durationMs": 108.39999985694885
+        },
+        {
+          "url": "/optimized/c74216a9a3234ff0-960.avif",
+          "bytes": 52291,
+          "durationMs": 1405.5
+        },
+        {
+          "url": "/optimized/0751727551817d6b-960.avif",
+          "bytes": 63379,
+          "durationMs": 1610.6000001430511
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/optimized/c74216a9a3234ff0-960.avif",
+          "naturalWidth": 795,
+          "renderedWidth": 795,
+          "complete": true
+        },
+        {
+          "src": "/optimized/0751727551817d6b-960.avif",
+          "naturalWidth": 795,
+          "renderedWidth": 795,
+          "complete": true
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "path": "/projects/project-2",
+      "run": 2,
+      "readyMs": 2221.600000143051,
+      "lcp": 1800,
+      "cls": 0.0015747191880465534,
+      "images": [
+        {
+          "url": "/optimized/753ce23140563870-1600.avif",
+          "bytes": 657,
+          "durationMs": 95.79999995231628
+        },
+        {
+          "url": "/optimized/c74216a9a3234ff0-960.avif",
+          "bytes": 52291,
+          "durationMs": 1374.7000000476837
+        },
+        {
+          "url": "/optimized/0751727551817d6b-960.avif",
+          "bytes": 63379,
+          "durationMs": 1611
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/optimized/c74216a9a3234ff0-960.avif",
+          "naturalWidth": 795,
+          "renderedWidth": 795,
+          "complete": true
+        },
+        {
+          "src": "/optimized/0751727551817d6b-960.avif",
+          "naturalWidth": 795,
+          "renderedWidth": 795,
+          "complete": true
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "path": "/projects/project-2",
+      "run": 3,
+      "readyMs": 2220,
+      "lcp": 1824,
+      "cls": 0.0015747191880465534,
+      "images": [
+        {
+          "url": "/optimized/753ce23140563870-1600.avif",
+          "bytes": 657,
+          "durationMs": 113.70000004768372
+        },
+        {
+          "url": "/optimized/c74216a9a3234ff0-960.avif",
+          "bytes": 52291,
+          "durationMs": 1375.2000000476837
+        },
+        {
+          "url": "/optimized/0751727551817d6b-960.avif",
+          "bytes": 63379,
+          "durationMs": 1594.7999999523163
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/optimized/c74216a9a3234ff0-960.avif",
+          "naturalWidth": 795,
+          "renderedWidth": 795,
+          "complete": true
+        },
+        {
+          "src": "/optimized/0751727551817d6b-960.avif",
+          "naturalWidth": 795,
+          "renderedWidth": 795,
+          "complete": true
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "path": "/",
+      "run": 1,
+      "readyMs": 1844,
+      "lcp": 1316,
+      "cls": 0.1020041799364777,
+      "images": [
+        {
+          "url": "/optimized/5f453ff28a9b7867-768.avif",
+          "bytes": 20203,
+          "durationMs": 925.6999998092651
+        },
+        {
+          "url": "/optimized/0000d3fea46563ff-768.avif",
+          "bytes": 35614,
+          "durationMs": 1501
+        },
+        {
+          "url": "/optimized/5615ed14eaf4d1d5-768.avif",
+          "bytes": 24713,
+          "durationMs": 1499.8999998569489
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/optimized/5f453ff28a9b7867-768.avif",
+          "naturalWidth": 358,
+          "renderedWidth": 356,
+          "complete": true
+        },
+        {
+          "src": "/optimized/0000d3fea46563ff-768.avif",
+          "naturalWidth": 358,
+          "renderedWidth": 356,
+          "complete": true
+        },
+        {
+          "src": "/optimized/5615ed14eaf4d1d5-768.avif",
+          "naturalWidth": 358,
+          "renderedWidth": 356,
+          "complete": true
+        },
+        {
+          "src": "/optimized/0d0299314b14063d-768.avif",
+          "naturalWidth": 358,
+          "renderedWidth": 356,
+          "complete": false
+        },
+        {
+          "src": "/optimized/353a1132a0066e5a-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 356,
+          "complete": false
+        },
+        {
+          "src": "/optimized/5297e01fed45716e-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 356,
+          "complete": false
+        },
+        {
+          "src": "/optimized/3acb72f132090adf-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 356,
+          "complete": false
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "path": "/",
+      "run": 2,
+      "readyMs": 1845.5,
+      "lcp": 1312,
+      "cls": 0.1020041799364777,
+      "images": [
+        {
+          "url": "/optimized/5f453ff28a9b7867-768.avif",
+          "bytes": 20203,
+          "durationMs": 891.9000000953674
+        },
+        {
+          "url": "/optimized/0000d3fea46563ff-768.avif",
+          "bytes": 35614,
+          "durationMs": 1453.2000000476837
+        },
+        {
+          "url": "/optimized/5615ed14eaf4d1d5-768.avif",
+          "bytes": 24713,
+          "durationMs": 1398.8999998569489
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/optimized/5f453ff28a9b7867-768.avif",
+          "naturalWidth": 358,
+          "renderedWidth": 356,
+          "complete": true
+        },
+        {
+          "src": "/optimized/0000d3fea46563ff-768.avif",
+          "naturalWidth": 358,
+          "renderedWidth": 356,
+          "complete": true
+        },
+        {
+          "src": "/optimized/5615ed14eaf4d1d5-768.avif",
+          "naturalWidth": 358,
+          "renderedWidth": 356,
+          "complete": true
+        },
+        {
+          "src": "/optimized/0d0299314b14063d-768.avif",
+          "naturalWidth": 358,
+          "renderedWidth": 356,
+          "complete": false
+        },
+        {
+          "src": "/optimized/353a1132a0066e5a-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 356,
+          "complete": false
+        },
+        {
+          "src": "/optimized/5297e01fed45716e-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 356,
+          "complete": false
+        },
+        {
+          "src": "/optimized/3acb72f132090adf-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 356,
+          "complete": false
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "path": "/",
+      "run": 3,
+      "readyMs": 1841.7000000476837,
+      "lcp": 1340,
+      "cls": 0.1020041799364777,
+      "images": [
+        {
+          "url": "/optimized/5f453ff28a9b7867-768.avif",
+          "bytes": 20203,
+          "durationMs": 887.6999998092651
+        },
+        {
+          "url": "/optimized/0000d3fea46563ff-768.avif",
+          "bytes": 35614,
+          "durationMs": 1436.5
+        },
+        {
+          "url": "/optimized/5615ed14eaf4d1d5-768.avif",
+          "bytes": 24713,
+          "durationMs": 1383.8999998569489
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/optimized/5f453ff28a9b7867-768.avif",
+          "naturalWidth": 358,
+          "renderedWidth": 356,
+          "complete": true
+        },
+        {
+          "src": "/optimized/0000d3fea46563ff-768.avif",
+          "naturalWidth": 358,
+          "renderedWidth": 356,
+          "complete": true
+        },
+        {
+          "src": "/optimized/5615ed14eaf4d1d5-768.avif",
+          "naturalWidth": 358,
+          "renderedWidth": 356,
+          "complete": true
+        },
+        {
+          "src": "/optimized/0d0299314b14063d-768.avif",
+          "naturalWidth": 358,
+          "renderedWidth": 356,
+          "complete": false
+        },
+        {
+          "src": "/optimized/353a1132a0066e5a-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 356,
+          "complete": false
+        },
+        {
+          "src": "/optimized/5297e01fed45716e-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 356,
+          "complete": false
+        },
+        {
+          "src": "/optimized/3acb72f132090adf-1280.webp",
+          "naturalWidth": 0,
+          "renderedWidth": 356,
+          "complete": false
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "path": "/projects/project-2",
+      "run": 1,
+      "readyMs": 2014.6000001430511,
+      "lcp": 1608,
+      "cls": 6.063811394968322e-05,
+      "images": [
+        {
+          "url": "/optimized/753ce23140563870-960.avif",
+          "bytes": 530,
+          "durationMs": 101.79999995231628
+        },
+        {
+          "url": "/optimized/c74216a9a3234ff0-768.avif",
+          "bytes": 37324,
+          "durationMs": 1244.5999999046326
+        },
+        {
+          "url": "/optimized/0751727551817d6b-768.avif",
+          "bytes": 45682,
+          "durationMs": 1418.2999999523163
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/optimized/c74216a9a3234ff0-768.avif",
+          "naturalWidth": 358,
+          "renderedWidth": 358,
+          "complete": true
+        },
+        {
+          "src": "/optimized/0751727551817d6b-768.avif",
+          "naturalWidth": 358,
+          "renderedWidth": 358,
+          "complete": true
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "path": "/projects/project-2",
+      "run": 3,
+      "readyMs": 2023.2999999523163,
+      "lcp": 1644,
+      "cls": 6.063811394968322e-05,
+      "images": [
+        {
+          "url": "/optimized/753ce23140563870-960.avif",
+          "bytes": 530,
+          "durationMs": 128.29999995231628
+        },
+        {
+          "url": "/optimized/c74216a9a3234ff0-768.avif",
+          "bytes": 37324,
+          "durationMs": 1220.7000000476837
+        },
+        {
+          "url": "/optimized/0751727551817d6b-768.avif",
+          "bytes": 45682,
+          "durationMs": 1397.7999999523163
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/optimized/c74216a9a3234ff0-768.avif",
+          "naturalWidth": 358,
+          "renderedWidth": 358,
+          "complete": true
+        },
+        {
+          "src": "/optimized/0751727551817d6b-768.avif",
+          "naturalWidth": 358,
+          "renderedWidth": 358,
+          "complete": true
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "path": "/projects/project-2",
+      "run": 2,
+      "readyMs": 2104.7000000476837,
+      "lcp": 1648,
+      "cls": 6.063811394968322e-05,
+      "images": [
+        {
+          "url": "/optimized/753ce23140563870-960.avif",
+          "bytes": 530,
+          "durationMs": 144.40000009536743
+        },
+        {
+          "url": "/optimized/c74216a9a3234ff0-768.avif",
+          "bytes": 37324,
+          "durationMs": 1248.6000001430511
+        },
+        {
+          "url": "/optimized/0751727551817d6b-768.avif",
+          "bytes": 45682,
+          "durationMs": 1407.8999998569489
+        }
+      ],
+      "displayed": [
+        {
+          "src": "/optimized/c74216a9a3234ff0-768.avif",
+          "naturalWidth": 358,
+          "renderedWidth": 358,
+          "complete": true
+        },
+        {
+          "src": "/optimized/0751727551817d6b-768.avif",
+          "naturalWidth": 358,
+          "renderedWidth": 358,
+          "complete": true
+        }
+      ]
+    }
+  ]
+}

@@ -3,6 +3,7 @@ import { ArrowLeft, ExternalLink, Github, Calendar, Tag, User, Globe } from 'luc
 import { projects } from '../data/projects';
 import { projectDetails } from '../data/projectDetails';
 import MockupCarousel from '../components/MockupCarousel';
+import ResponsiveImage from '../components/ResponsiveImage';
 // import BeforeAfterCarousel from '../components/BeforeAfterCarousel';
 
 const ProjectDetail = () => {
@@ -35,16 +36,18 @@ const ProjectDetail = () => {
       <section className="gradient-bg py-16 relative overflow-hidden">
         {/* Immagine di sfondo con opacità e proporzioni mantenute */}
         <div className="absolute inset-0">
-          <img 
+          <ResponsiveImage
             src={projectDetail.heroImage}
+            sizes="100vw"
+            priority
             alt={`${project.title} background`}
             className="w-full h-full object-cover opacity-100"
           />
         </div>
-        
+
         {/* Overlay per migliorare la leggibilità */}
         <div className="absolute inset-0 bg-gradient-to-r from-white/90 to-white/70" />
-        
+
         <div className="container-custom relative z-10">
           <Link
             to="/projects"
@@ -110,7 +113,7 @@ const ProjectDetail = () => {
               {/* Mockups Gallery */}
               <div className="mb-12">
                 <h2 className="text-2xl font-bold text-slate-900 mb-6">Mockups del progetto</h2>
-                <MockupCarousel projectTitle={project.title} projectId={project.id} />
+                <MockupCarousel key={project.id} projectTitle={project.title} projectId={project.id} />
               </div>
 
               {/* Features */}

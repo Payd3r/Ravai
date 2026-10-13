@@ -1,11 +1,10 @@
-const CACHE_NAME = 'ravai-v2';
-const STATIC_CACHE = 'ravai-static-v2';
-const DYNAMIC_CACHE = 'ravai-dynamic-v2';
+const CACHE_NAME = 'ravai-v3';
+const STATIC_CACHE = 'ravai-static-v3';
+const DYNAMIC_CACHE = 'ravai-dynamic-v3';
 
 // Risorse da cachare immediatamente
 const STATIC_ASSETS = [
   '/',
-  '/index.html',
   '/logo.png'
 ];
 
