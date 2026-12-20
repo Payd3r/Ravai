@@ -15,17 +15,20 @@ services:
     volumes:
       - frontend_build:/app/dist
     networks:
-      - web-proxy
+      - ravai_internal
+      - cloudflared
 
   # Backend API - Invio preventivi con PDF
   backend:
+    mem_limit: 512m
+    memswap_limit: 512m
     build:
       context: .
       dockerfile: server/Dockerfile
     container_name: ravai_backend
     restart: unless-stopped
     ports:
-      - "3000:3000"
+      - "127.0.0.1:3000:3000"
     environment:
       PORT: 3000
       SMTP_HOST: smtps.aruba.it
@@ -34,12 +37,14 @@ services:
       SMTP_PASS: ${SMTP_PASS}
       CORS_ORIGIN: ${CORS_ORIGIN:-*}
     networks:
-      - web-proxy
+      - ravai_internal
 
 volumes:
   frontend_build:
     driver: local
 
 networks:
-  web-proxy:
+  ravai_internal:
+    external: true
+  cloudflared:
     external: true

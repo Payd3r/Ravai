@@ -85,7 +85,7 @@ export const projectDetails: Record<string, ProjectDetail> = {
     description: 'Landing page per un B&B di Cantù con design moderno, responsive e ottimizzata per le prenotazioni.',
     year: 2025,
     client: 'Betta47 B&B',
-    url: 'https://betta47.andrea-mauri.duckdns.org/',
+    url: 'https://betta47.ravai.it/',
     category: 'Bed & Breakfast',
 
     businessGoals: [
@@ -159,7 +159,7 @@ export const projectDetails: Record<string, ProjectDetail> = {
     description: 'Sito web completo per un centro estetico con sistema di prenotazioni online e galleria servizi.',
     year: 2025,
     client: 'Le Chic di Cinzia',
-    url: 'https://lechic.andrea-mauri.duckdns.org/',
+    url: 'https://lechic.ravai.it/',
     category: 'Centro Estetico',
 
     businessGoals: [
@@ -225,7 +225,7 @@ export const projectDetails: Record<string, ProjectDetail> = {
     description: 'Sito web per pizzeria d\'asporto con posti a sedere, specializzata in pizze con impasto integrale e senza glutine.',
     year: 2025,
     client: 'La Lariana',
-    url: 'https://lariana.andrea-mauri.duckdns.org/',
+    url: 'https://lariana.ravai.it/',
     category: 'Pizzeria & Ristorante',
 
     businessGoals: [
@@ -293,7 +293,7 @@ export const projectDetails: Record<string, ProjectDetail> = {
     description: 'Sito web su misura per fotografo con gestione progetti, galleria e pannello admin per upload e gestione contenuti.',
     year: 2025,
     client: 'Farao Studio',
-    url: 'https://faraostudio.andrea-mauri.duckdns.org/',
+    url: 'https://andreafarao.com/',
     category: 'Fotografia',
 
     businessGoals: [
@@ -429,7 +429,7 @@ export const projectDetails: Record<string, ProjectDetail> = {
     description: 'Una landing page moderna e responsive per un ristorante pizzeria con design accattivante e focus sulla conversione.',
     year: 2025,
     client: 'I Gladiatori',
-    url: 'https://gladiatori.andrea-mauri.duckdns.org/',
+    url: 'https://gladiatori.ravai.it/',
     category: 'Pizzeria & Ristorante',
 
     // Informazioni business

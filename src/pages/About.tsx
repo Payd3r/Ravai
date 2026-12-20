@@ -61,7 +61,7 @@ const About = () => {
       image: '/team/andrea.jpeg',
       description: 'Laureato in Informatica presso l\'Università dell\'Insubria. Ha lavorato come professore di informatica e oggi studio in Magistrale presso l\'Università Bicocca. Nel tempo libero testa nuovi strumenti, studia le evoluzioni digitali e sperimenta soluzioni per rendere i siti sempre più {{performanti}}. \n{{Struttura}}. {{Precisione}}. {{Logica}}.',
       skills: ['React', 'TypeScript', 'Node.js', 'UI/UX'],
-      portfolio: 'https://portfolio.andrea-mauri.duckdns.org/',
+      portfolio: 'https://mauriandrea.it/',
       github: 'https://github.com/Payd3r'
     },
     {

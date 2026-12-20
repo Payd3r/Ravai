@@ -20,7 +20,7 @@ export const projects: Project[] = [
     image: '/cardCover/betta47.jpg',
     year: 2025,
     client: 'Betta47 B&B',
-    url: 'https://betta47.andrea-mauri.duckdns.org/',
+    url: 'https://betta47.ravai.it/',
     github: 'https://github.com/Payd3r/Betta47',
     category: 'Bed & Breakfast'
   },
@@ -32,7 +32,7 @@ export const projects: Project[] = [
     image: '/cardCover/le_chic.jpg',
     year: 2025,
     client: 'Le Chic di Cinzia',
-    url: 'https://lechic.andrea-mauri.duckdns.org/',
+    url: 'https://lechic.ravai.it/',
     github: 'https://github.com/Payd3r/LeChic',
     category: 'Centro Estetico'
   },
@@ -44,7 +44,7 @@ export const projects: Project[] = [
     image: '/cardCover/la_lariana.jpg',
     year: 2025,
     client: 'La Lariana',
-    url: 'https://lariana.andrea-mauri.duckdns.org/',
+    url: 'https://lariana.ravai.it/',
     github: 'https://github.com/Payd3r/Lariana',
     category: 'Pizzeria & Ristorante'
   },
@@ -56,7 +56,7 @@ export const projects: Project[] = [
     image: '/cardCover/faraostudio.jpg',
     year: 2025,
     client: 'Farao Studio',
-    url: 'https://faraostudio.andrea-mauri.duckdns.org/',
+    url: 'https://andreafarao.com/',
     github: 'https://github.com/Payd3r/rafa',
     category: 'Fotografia'
   },
@@ -81,7 +81,7 @@ export const projects: Project[] = [
     image: '/cardCover/i_gladiatori.jpg',
     year: 2025,
     client: 'I Gladiatori',
-    url: 'https://gladiatori.andrea-mauri.duckdns.org/',
+    url: 'https://gladiatori.ravai.it/',
     github: 'https://github.com/Payd3r/I-Gladiatori',
     category: 'Pizzeria & Ristorante'
   }
