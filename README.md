@@ -1,5 +1,8 @@
 # 🚀 RAVAI — Digital Web Agency & Interactive Project Configurator
 
+Sito di [RAVAI](https://www.ravai.it/), realizzato da [Andrea Mauri](https://mauriandrea.it/), sviluppatore web a Como. [Case study](https://mauriandrea.it/projects/ravai/)
+
+
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge&logo=git" alt="Status" />
   <img src="https://img.shields.io/badge/Frontend-React_18_+_Vite-61DAFB?style=for-the-badge&logo=react" alt="React 18" />

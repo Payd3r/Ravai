@@ -30,3 +30,8 @@ dist-ssr
 # Generated responsive images (npm run optimize:images / build / dev)
 public/optimized/
 src/data/imageManifest.json
+
+# variabili d'ambiente
+.env
+.env.*
+!.env.example
